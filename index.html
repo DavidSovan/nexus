@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS — Premium Tech Store</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">NEX<span>U</span>S</div>
+      <div class="nav-right">
+        <button class="cart-btn" id="cartBtn">
+          <span class="cart-icon">🛒</span>
+          Cart
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-eyebrow">New Arrivals 2026</div>
+      <h1>Tech that<br /><em>moves you forward</em></h1>
+      <p>
+        Premium electronics curated for the relentless innovator. Free shipping
+        on orders over $99.
+      </p>
+    </section>
+
+    <div class="controls">
+      <div class="search-wrap">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input
+          class="search-input"
+          id="searchInput"
+          type="text"
+          placeholder="Search products…"
+        />
+      </div>
+      <select id="priceSort">
+        <option value="">Price: Any</option>
+        <option value="asc">Price: Low → High</option>
+        <option value="desc">Price: High → Low</option>
+      </select>
+      <div class="filter-tabs" id="filterTabs"></div>
+    </div>
+
+    <div class="results-info" id="resultsInfo"></div>
+
+    <div class="grid-wrap">
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <div class="cart-title">Your Cart</div>
+        <button class="cart-close" id="cartClose">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-summary" id="cartSummary"></div>
+        <button class="checkout-btn" id="checkoutBtn">
+          Checkout
+        </button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <footer>
+      © 2026 <span>NEXUS</span> — Premium Electronics. All rights reserved.
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
